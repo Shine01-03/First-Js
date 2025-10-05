@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma To-Do List Pro</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="container">
+        <h1>📝 Ma To-Do List Pro</h1>
+        
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">Toutes</button>
+            <button class="filter-btn" data-filter="active">Actives</button>
+            <button class="filter-btn" data-filter="completed">Terminées</button>
+        </div>
+
+        <div class="input-section">
+            <input 
+                type="text" 
+                id="taskInput" 
+                placeholder="Ajouter une nouvelle tâche..."
+                autocomplete="off"
+            >
+            <button id="addBtn">Ajouter</button>
+        </div>
+
+        <div class="priority-section">
+            <label>Priorité :</label>
+            <button class="priority-btn priority-high" data-priority="high">Haute</button>
+            <button class="priority-btn priority-medium" data-priority="medium">Moyenne</button>
+            <button class="priority-btn priority-low selected" data-priority="low">Basse</button>
+        </div>
+
+        <div class="actions">
+            <button class="action-btn" id="clearCompleted">🗑️ Effacer terminées</button>
+            <button class="action-btn" id="clearAll">❌ Tout effacer</button>
+        </div>
+
+        <ul id="taskList"></ul>
+        
+        <div class="stats" id="stats">
+            <span id="taskCount">0 tâche(s)</span> • 
+            <span id="completedCount">0 terminée(s)</span> • 
+            <span id="activeCount">0 active(s)</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
